@@ -257,3 +257,11 @@ body.moto .canal:hover b .fumaca i:nth-child(2){animation-delay:.3s}body.moto .c
 @keyframes fumaca{0%{transform:translate(0,0) scale(.5);opacity:.8}100%{transform:translate(-14px,-6px) scale(1.8);opacity:0}}
 
 body:not(.moto) .canal b{overflow:hidden}
+
+/* setas do banner: só contorno; fundo aparece no hover */
+.navseta{background:transparent;backdrop-filter:none;border:1.5px solid rgba(var(--rgb),.6);transition:opacity .25s,transform .25s,border-color .2s,background .2s}
+.navseta:hover{background:var(--topo);backdrop-filter:blur(6px);border-color:var(--am)}
+/* setas: círculo e seta da mesma cor (Casa = cor do texto, Moto = vermelho) */
+.navseta{color:#1a1a1f;border-color:currentColor}
+body.moto .navseta{color:var(--am)}
+.navseta:hover{border-color:var(--am)}
